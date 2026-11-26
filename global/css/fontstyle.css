@@ -71,3 +71,7 @@ u {
     font-family: ubuntu-regular;
     font-size: small;
 }
+
+.italic {
+    font-style: italic;
+}
