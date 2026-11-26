@@ -1,3 +1,8 @@
+@font-face {
+    font-family: blackopsone-regular;
+    src: url("https://static.aocalux.com/global/fonts/BlackOpsOne/BlackOpsOne-Regular.ttf");
+}
+
 .title {
     font-family: blackopsone-regular;
 }
