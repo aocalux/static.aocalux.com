@@ -1,0 +1,66 @@
+.math-rap {
+    background-color: #212121;
+    border: 1px solid #212121;
+    border-radius: 8px 8px;
+    font-family: monospace;
+    padding: 10px;
+    overflow: auto;
+    font-size: larger;
+    color: whitesmoke;
+    width: calc(100% - 23px);
+}
+
+.math-com {
+    margin-left: 0;
+    font-size: inherit;
+    padding-left: 7px;
+}
+
+.math {
+    background-color: #212121;
+    border: 1px solid #212121;
+    border-radius: 8px 8px;
+    font-family: monospace;
+    padding: 0;
+    overflow: auto;
+    font-size: inherit;
+    color: whitesmoke;
+}
+
+td:nth-child(1) {
+    width: 0;
+    white-space: nowrap;
+    padding-right: 10px;
+}
+
+td:nth-child(2) {
+    width: 0;
+    white-space: nowrap;
+    padding-right: 30px;
+}
+
+.math-inline {
+    background-color: #212121;
+    border: 1px solid #212121;
+    border-radius: 6px 6px;
+    font-family: monospace;
+    padding-left: 3px;
+    padding-right: 3px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    font-size: larger;
+    line-height: 1.5;
+    color: whitesmoke;
+}
+
+.math-pre {
+    background-color: #212121;
+    border: 1px solid #212121;
+    border-radius: 8px 8px;
+    font-family: monospace;
+    padding: 10px;
+    overflow: auto;
+    line-height: 135%;
+    font-size: larger;
+    color: whitesmoke;
+}
