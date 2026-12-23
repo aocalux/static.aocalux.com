@@ -64,3 +64,8 @@ td:nth-child(2) {
     font-size: larger;
     color: whitesmoke;
 }
+
+.math pre {
+    width: 0;
+    white-space: nowrap ;
+}
