@@ -33,19 +33,19 @@
     white-space: nowrap;
 }
 
-td:nth-child(1) {
+.math td:nth-child(1) {
     width: 0;
     white-space: nowrap;
     padding-right: 10px;
 }
 
-td:nth-child(2) {
+.math td:nth-child(2) {
     width: 0;
     white-space: nowrap;
     padding-right: 50px;
 }
 
-td:nth-child(3) {
+.math td:nth-child(3) {
     width: 0;
     white-space: nowrap;
     padding-right: 50px;
