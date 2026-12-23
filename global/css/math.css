@@ -54,7 +54,7 @@
 }
 
 .math-light,
-td:nth-child(4) {
+.math td:nth-child(4) {
     font-style: italic;
     color: rgb(210, 210, 210);
 }
