@@ -49,13 +49,11 @@
     width: 0;
     white-space: nowrap;
     padding-right: 50px;
-    font-style: italic;
     color: rgb(210, 210, 210);
 }
 
 .math-light,
 .math td:nth-child(4) {
-    font-style: italic;
     color: rgb(210, 210, 210);
 }
 
