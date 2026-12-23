@@ -1,11 +1,16 @@
+@font-face {
+    font-family: GoogleSansCode;
+    src: url("https://static.aocalux.com/global/fonts/GoogleSansCode/GoogleSansCode-VariableFont_MONO,wght.ttf");
+}
+
 .math-rap {
     background-color: #212121;
     border: 1px solid #212121;
     border-radius: 8px 8px;
-    font-family: monospace;
+    font-family: GoogleSansCode;
     padding: 10px;
     overflow: auto;
-    font-size: larger;
+    font-size: medium;
     color: whitesmoke;
     width: calc(100% - 23px);
 }
@@ -20,11 +25,12 @@
     background-color: #212121;
     border: 1px solid #212121;
     border-radius: 8px 8px;
-    font-family: monospace;
+    font-family: GoogleSansCode;
     padding: 0;
     overflow: auto;
     font-size: inherit;
     color: whitesmoke;
+    white-space: nowrap;
 }
 
 td:nth-child(1) {
@@ -36,19 +42,33 @@ td:nth-child(1) {
 td:nth-child(2) {
     width: 0;
     white-space: nowrap;
-    padding-right: 30px;
+    padding-right: 50px;
+}
+
+td:nth-child(3) {
+    width: 0;
+    white-space: nowrap;
+    padding-right: 50px;
+    font-style: italic;
+    color: rgb(210, 210, 210);
+}
+
+.math-light,
+td:nth-child(4) {
+    font-style: italic;
+    color: rgb(210, 210, 210);
 }
 
 .math-inline {
     background-color: #212121;
     border: 1px solid #212121;
     border-radius: 6px 6px;
-    font-family: monospace;
+    font-family: GoogleSansCode;
     padding-left: 3px;
     padding-right: 3px;
     padding-top: 2px;
     padding-bottom: 2px;
-    font-size: larger;
+    font-size: inherit;
     line-height: 1.5;
     color: whitesmoke;
 }
@@ -57,15 +77,14 @@ td:nth-child(2) {
     background-color: #212121;
     border: 1px solid #212121;
     border-radius: 8px 8px;
-    font-family: monospace;
+    font-family: GoogleSansCode;
     padding: 10px;
     overflow: auto;
     line-height: 135%;
-    font-size: larger;
+    font-size: medium;
     color: whitesmoke;
 }
 
 .math pre {
-    width: 0;
-    white-space: nowrap ;
+    display: inline;
 }

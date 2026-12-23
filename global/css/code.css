@@ -1,12 +1,17 @@
+@font-face {
+    font-family: GoogleSansCode;
+    src: url("https://static.aocalux.com/global/fonts/GoogleSansCode/GoogleSansCode-VariableFont_MONO,wght.ttf");
+}
+
 pre {
   background-color: #212121;
   border: 1px solid #212121;
   border-radius: 8px 8px;
-  font-family: monospace;
+  font-family: GoogleSansCode;
   padding: 10px;
   overflow: auto;
   line-height: 135%;
-  font-size: larger;
+  font-size: medium;
 }
 
 .comment {
@@ -33,9 +38,9 @@ pre {
   background-color: #212121;
   border: 1px solid #212121;
   border-radius: 6px 6px;
-  font-family: monospace;
+  font-family: GoogleSansCode;
   padding-left: 3px;
   padding-right: 3px;
-  font-size: larger;
+  font-size: medium;
   line-height: 1.5;
 }
