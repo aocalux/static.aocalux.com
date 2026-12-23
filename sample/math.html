@@ -1,4 +1,6 @@
 <link rel="stylesheet" href="/global/css/math.css">
+<link rel="stylesheet" href="/global/css/code.css">
+<style>pre { color: whitesmoke; }</style>
 <div class="math-rap">
     <table class="math">
         <tr>
@@ -89,3 +91,23 @@
         => Number of completions
     </span>
 </div>  
+
+
+<pre><code class="keyword">def</code> <code class="function">sqrt</code>(a, tolerance = <code class="number">1e-10</code>):
+    <code class="keyword">if</code> a &lt; <code class="number">0</code>:
+        <code class="keyword">raise</code> <code class="function">ValueError</code>(<code class="string">"Expected a non-negative number."</code>)
+
+    <code class="keyword">if</code> a == <code class="number">0</code>:
+        <code class="keyword">return</code> <code class="number">0</code>
+
+    x = <code class="function">max</code>(<code class="number">1.0</code>, a)
+
+    <code class="keyword">while True</code>:
+        y = (x + a / x) / <code class="number">2</code>
+
+        <code class="keyword">if</code> <code class="function">abs</code>(y - x) &lt;= tolerance * y:
+            <code class="keyword">return</code> y
+
+        x = y
+
+<code class="function">print</code>(<code class="string">f"sqrt(2) = {sqrt(2):.10f}"</code>)</pre>
